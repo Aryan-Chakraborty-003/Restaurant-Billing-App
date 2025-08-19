@@ -1,0 +1,20 @@
+# Java / Maven
+target/
+*.class
+*.log
+*.iml
+.idea/
+.project
+.classpath
+.settings/
+
+# Node (if your frontend uses Node/React)
+node_modules/
+.dist/
+.build/
+.env
+.DS_Store
+
+# OS / Misc
+Thumbs.db
+*.swp

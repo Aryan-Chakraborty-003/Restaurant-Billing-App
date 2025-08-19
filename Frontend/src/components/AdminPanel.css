@@ -1,0 +1,84 @@
+.admin-panel-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 0 12px #ccc;
+}
+
+.admin-panel-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.add-item-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-item-form input {
+  padding: 8px;
+  flex: 1;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.add-item-form button {
+  padding: 8px 16px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.items-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.items-table th, .items-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.items-table input {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+.items-table button {
+  padding: 5px 10px;
+  border: none;
+  margin-right: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.items-table .update {
+  background-color: #4caf50;
+  color: white;
+}
+
+.items-table .delete {
+  background-color: #f44336;
+  color: white;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.footer button {
+  padding: 8px 16px;
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
